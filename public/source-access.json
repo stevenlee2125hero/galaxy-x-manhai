@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:30:18.724Z",
+  "updatedAt": "2026-12-11T08:17:21.797Z",
   "policies": {
     "MANGA Plus": {
       "tier": "overseas",
@@ -11,7 +11,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:18.414Z",
+      "checkedAt": "2026-12-11T08:17:21.600Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://mangaplus.shueisha.co.jp/"
@@ -25,7 +25,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:18.300Z",
+      "checkedAt": "2026-12-11T08:17:21.727Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://manga.bilibili.com/"
@@ -39,7 +39,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:17.983Z",
+      "checkedAt": "2026-12-11T08:17:21.391Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -53,7 +53,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:17.978Z",
+      "checkedAt": "2026-12-11T08:17:21.470Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -67,7 +67,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:18.243Z",
+      "checkedAt": "2026-12-11T08:17:21.700Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.tappytoon.com/en/"
@@ -81,7 +81,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:18.723Z",
+      "checkedAt": "2026-12-11T08:17:21.699Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.webtoons.com/en/"
@@ -95,7 +95,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-10T06:30:18.201Z",
+      "checkedAt": "2026-12-11T08:17:21.523Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.dcuniverseinfinite.com/"
@@ -111,8 +111,8 @@
       "health": "online",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://www.webtoons.com/zh-hant/fantasy/the-returned-c-rank-tank-wont-die/list?title_no=8054",
-      "checkedAt": "2026-12-10T06:30:18.224Z"
+      "finalUrl": "https://www.webtoons.com/zh-hant/fantasy/reviving-my-poor-estate/list?title_no=11596",
+      "checkedAt": "2026-12-11T08:17:21.796Z"
     },
     "Kitsu 作品资料": {
       "tier": "overseas",
@@ -126,7 +126,7 @@
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://kitsu.app/manga/hikaeme-ni-itte-mo-kore-wa-ai",
-      "checkedAt": "2026-12-10T06:30:18.247Z"
+      "checkedAt": "2026-12-11T08:17:21.474Z"
     }
   }
 }
