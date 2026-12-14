@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T06:41:21.589Z",
+  "updatedAt": "2026-12-14T06:52:28.283Z",
   "policies": {
     "MANGA Plus": {
       "tier": "overseas",
@@ -11,7 +11,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.234Z",
+      "checkedAt": "2026-12-14T06:52:28.168Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://mangaplus.shueisha.co.jp/"
@@ -25,7 +25,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.164Z",
+      "checkedAt": "2026-12-14T06:52:28.154Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://manga.bilibili.com/"
@@ -39,7 +39,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.050Z",
+      "checkedAt": "2026-12-14T06:52:27.934Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -53,7 +53,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.046Z",
+      "checkedAt": "2026-12-14T06:52:28.009Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -67,7 +67,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.256Z",
+      "checkedAt": "2026-12-14T06:52:27.934Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.tappytoon.com/en/"
@@ -81,7 +81,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.437Z",
+      "checkedAt": "2026-12-14T06:52:28.282Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.webtoons.com/en/"
@@ -95,7 +95,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-13T06:41:21.588Z",
+      "checkedAt": "2026-12-14T06:52:27.918Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.dcuniverseinfinite.com/"
@@ -111,8 +111,8 @@
       "health": "online",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://www.webtoons.com/zh-hant/romance/hate-girl/list?title_no=10958",
-      "checkedAt": "2026-12-13T06:41:21.235Z"
+      "finalUrl": "https://www.webtoons.com/zh-hant/school/studygroup/list?title_no=1679",
+      "checkedAt": "2026-12-14T06:52:28.137Z"
     },
     "Kitsu 作品资料": {
       "tier": "overseas",
@@ -125,8 +125,8 @@
       "health": "restricted",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://kitsu.app/manga/mamacolle",
-      "checkedAt": "2026-12-13T06:41:21.238Z"
+      "finalUrl": "https://kitsu.app/manga/kindai-renai",
+      "checkedAt": "2026-12-14T06:52:27.958Z"
     }
   }
 }
