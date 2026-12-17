@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-16T23:18:20.097Z",
+  "updatedAt": "2026-12-17T20:53:13.442Z",
   "titles": {
     "one-piece": {
       "name": "航海王 · 哔哩哔哩漫画",
       "latest": 1190,
-      "checkedAt": "2026-12-16T23:18:16.234Z",
+      "checkedAt": "2026-12-17T20:53:07.856Z",
       "sourceUrl": "https://manga.bilibili.com/detail/mc24742"
     },
     "naruto": {
       "name": "火影忍者 · 哔哩哔哩漫画",
       "latest": 702,
-      "checkedAt": "2026-12-16T23:18:16.859Z",
+      "checkedAt": "2026-12-17T20:53:09.505Z",
       "sourceUrl": "https://manga.bilibili.com/detail/mc24733"
     },
     "dragon-ball": {
       "name": "龙珠 · 哔哩哔哩漫画",
       "latest": 543,
-      "checkedAt": "2026-12-16T23:18:17.877Z",
+      "checkedAt": "2026-12-17T20:53:10.431Z",
       "sourceUrl": "https://manga.bilibili.com/detail/mc24743"
     },
     "chainsaw-man": {
       "name": "电锯人 · 哔哩哔哩漫画",
       "latest": 232,
-      "checkedAt": "2026-12-16T23:18:18.298Z",
+      "checkedAt": "2026-12-17T20:53:11.004Z",
       "sourceUrl": "https://manga.bilibili.com/detail/mc28376"
     },
     "jujutsu-kaisen": {
       "name": "咒术回战 · 哔哩哔哩漫画",
       "latest": 301,
-      "checkedAt": "2026-12-16T23:18:18.707Z",
+      "checkedAt": "2026-12-17T20:53:11.776Z",
       "sourceUrl": "https://manga.bilibili.com/detail/mc26505"
     }
   }
