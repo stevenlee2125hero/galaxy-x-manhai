@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T20:53:13.443Z",
+  "updatedAt": "2026-12-18T20:53:46.821Z",
   "policies": {
     "MANGA Plus": {
       "tier": "overseas",
@@ -11,7 +11,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.287Z",
+      "checkedAt": "2026-12-18T20:53:46.540Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://mangaplus.shueisha.co.jp/"
@@ -25,7 +25,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.106Z",
+      "checkedAt": "2026-12-18T20:53:46.496Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://manga.bilibili.com/"
@@ -39,7 +39,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.034Z",
+      "checkedAt": "2026-12-18T20:53:46.314Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -53,7 +53,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.062Z",
+      "checkedAt": "2026-12-18T20:53:46.361Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -67,7 +67,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.169Z",
+      "checkedAt": "2026-12-18T20:53:46.416Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.tappytoon.com/en/"
@@ -81,7 +81,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.282Z",
+      "checkedAt": "2026-12-18T20:53:46.718Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.webtoons.com/en/"
@@ -95,7 +95,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-17T20:53:13.063Z",
+      "checkedAt": "2026-12-18T20:53:46.339Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.dcuniverseinfinite.com/"
@@ -111,8 +111,8 @@
       "health": "online",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://www.webtoons.com/zh-hant/fantasy/the-reborn-young-lord-is-an-assassin/list?title_no=6321",
-      "checkedAt": "2026-12-17T20:53:13.442Z"
+      "finalUrl": "https://www.webtoons.com/zh-hant/slice-of-life/webtoonevent/list?title_no=2439",
+      "checkedAt": "2026-12-18T20:53:46.820Z"
     },
     "Kitsu 作品资料": {
       "tier": "overseas",
@@ -125,8 +125,8 @@
       "health": "restricted",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://kitsu.app/manga/cirque-arachne",
-      "checkedAt": "2026-12-17T20:53:13.063Z"
+      "finalUrl": "https://kitsu.app/manga/dou-danjo",
+      "checkedAt": "2026-12-18T20:53:46.389Z"
     }
   }
 }
