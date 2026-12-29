@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:11:44.083Z",
+  "updatedAt": "2026-12-29T00:50:21.530Z",
   "policies": {
     "MANGA Plus": {
       "tier": "overseas",
@@ -11,7 +11,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.791Z",
+      "checkedAt": "2026-12-29T00:50:21.529Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://mangaplus.shueisha.co.jp/"
@@ -25,7 +25,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.864Z",
+      "checkedAt": "2026-12-29T00:50:21.374Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://manga.bilibili.com/"
@@ -39,7 +39,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.648Z",
+      "checkedAt": "2026-12-29T00:50:21.239Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -53,7 +53,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.738Z",
+      "checkedAt": "2026-12-29T00:50:21.223Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -67,7 +67,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.913Z",
+      "checkedAt": "2026-12-29T00:50:21.359Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.tappytoon.com/en/"
@@ -81,7 +81,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.913Z",
+      "checkedAt": "2026-12-29T00:50:21.380Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.webtoons.com/en/"
@@ -95,7 +95,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-27T21:11:43.732Z",
+      "checkedAt": "2026-12-29T00:50:21.325Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.dcuniverseinfinite.com/"
@@ -111,8 +111,8 @@
       "health": "online",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://www.webtoons.com/zh-hant/romance/kind-intruder/list?title_no=8985",
-      "checkedAt": "2026-12-27T21:11:44.082Z"
+      "finalUrl": "https://www.webtoons.com/zh-hant/fantasy/the-corruption-immune-hunter/list?title_no=11574",
+      "checkedAt": "2026-12-29T00:50:21.512Z"
     },
     "Kitsu 作品资料": {
       "tier": "overseas",
@@ -125,8 +125,8 @@
       "health": "restricted",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://kitsu.app/manga/senpai-kara-me-ga-hanasenai-to-aru-kaishain-no-nichijou",
-      "checkedAt": "2026-12-27T21:11:43.794Z"
+      "finalUrl": "https://kitsu.app/manga/aiura",
+      "checkedAt": "2026-12-29T00:50:21.343Z"
     }
   }
 }
