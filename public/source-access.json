@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:32:13.749Z",
+  "updatedAt": "2026-12-30T23:37:29.072Z",
   "policies": {
     "MANGA Plus": {
       "tier": "overseas",
@@ -11,7 +11,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.620Z",
+      "checkedAt": "2026-12-30T23:37:28.916Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://mangaplus.shueisha.co.jp/"
@@ -25,7 +25,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.425Z",
+      "checkedAt": "2026-12-30T23:37:28.867Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://manga.bilibili.com/"
@@ -39,7 +39,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.525Z",
+      "checkedAt": "2026-12-30T23:37:28.769Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -53,7 +53,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.339Z",
+      "checkedAt": "2026-12-30T23:37:28.811Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.viz.com/shonenjump"
@@ -67,7 +67,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.545Z",
+      "checkedAt": "2026-12-30T23:37:28.904Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.tappytoon.com/en/"
@@ -81,7 +81,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.690Z",
+      "checkedAt": "2026-12-30T23:37:29.071Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.webtoons.com/en/"
@@ -95,7 +95,7 @@
       "risk": false,
       "removed": false,
       "health": "online",
-      "checkedAt": "2026-12-29T22:32:13.363Z",
+      "checkedAt": "2026-12-30T23:37:28.813Z",
       "riskScan": "unavailable",
       "riskReasons": [],
       "finalUrl": "https://www.dcuniverseinfinite.com/"
@@ -111,8 +111,8 @@
       "health": "online",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://www.webtoons.com/zh-hant/drama/superstar-from-age-zero/list?title_no=9682",
-      "checkedAt": "2026-12-29T22:32:13.748Z"
+      "finalUrl": "https://www.webtoons.com/zh-hant/fantasy/the-100th-regression-of-the-max-level-player/list?title_no=11261",
+      "checkedAt": "2026-12-30T23:37:28.910Z"
     },
     "Kitsu 作品资料": {
       "tier": "overseas",
@@ -125,8 +125,8 @@
       "health": "restricted",
       "riskScan": "unavailable",
       "riskReasons": [],
-      "finalUrl": "https://kitsu.app/manga/aiura",
-      "checkedAt": "2026-12-29T22:32:13.455Z"
+      "finalUrl": "https://kitsu.app/manga/hikaeme-ni-itte-mo-kore-wa-ai",
+      "checkedAt": "2026-12-30T23:37:28.800Z"
     }
   }
 }
